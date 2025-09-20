@@ -17,3 +17,18 @@ button:hover{
 div label {
     border-radius: 30px;
 }
+body button{
+    border-radius: 10px;
+    border-width: 10px;
+}
+
+body a{
+    text-decoration: none;
+    margin-left: 50px;
+    color:snow;
+    font-size: 30px;
+
+    font-style: italic;
+    font-weight: bold;
+
+} 

@@ -1,8 +1,8 @@
 h2 {
-    color:#35040e;
-    padding-top: 200px;
+    color:rgb(53, 95, 11);
+    padding-top: 50ppx;
     font-size:75px;
-    margin-left: 40px   ;
+    margin-left: 100px   ;
     
 }
 body{
@@ -14,11 +14,12 @@ body a{
     margin-left: 50px;
     color:snow;
     font-size: 30px;
-    border-style: dashed;
-    border-radius: 20px;
-    border-color: black;
-    border-width: 5px;
+
     font-style: italic;
     font-weight: bold;
 
 } 
+i {
+    color:oklch(44.52% 0.27683 266.366);
+    font-weight: 20px;
+}

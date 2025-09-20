@@ -1,5 +1,5 @@
 body{
-    background-color: wheat;
+    background-image: url("terms/pexels-photo-247599.jpeg");
 
 }
 img:hover{
@@ -24,5 +24,20 @@ img {
         height:400px;
     }
 }
+body button{
+    border-radius: 10px;
+    border-width: 10px;
+}
+
+body a{
+    text-decoration: none;
+    margin-left: 50px;
+    color:black;
+    font-size: 30px;
+    font-style: italic;
+    font-weight: bold;
+
+} 
+
 
 

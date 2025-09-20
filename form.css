@@ -1,15 +1,37 @@
-body
-{
-
-    background-color: burlywood;
-
-}
 div{
-    margin-left: 500px;
-    padding-top: 50px;
+margin-left: 100px;
+    padding-top: 20px;
 }
-div{
+
+body{
+    background-color: grey;
+    font-size: 20px;
+}body button{
+    border-radius: 10px;
+    border-width: 10px;
+}
+/*div{
     padding-top:20px ;
     display: flex;
     gap: 10px;
+}*/
+
+body a{
+    text-decoration: none;
+    margin-left: 50px;
+    color:black;
+    font-size: 30px;
+
+    font-style: italic;
+    font-weight: bold;
+
+} 
+.oval{
+    background-color: black;
+    width: 500px;
+    length:600px;
+    color: aliceblue;
+    margin-left: 400px;
+    border-radius:50px ;
+
 }

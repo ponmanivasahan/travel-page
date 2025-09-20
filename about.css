@@ -21,11 +21,19 @@ img{
 img:hover{
      transform: scale(1.2);
 }
-.square{
-    width: 250px;
-    height: 200px;
-    background-color:snow;
-    margin-left: 20px;
-    border-width:5px ;
+body button{
     border-radius: 10px;
+    border-width: 5px;
 }
+
+body a{
+    text-decoration: none;
+    margin-left: 50px;
+    color:rgb(5, 2, 2);
+    font-size: 30px;
+
+    font-style: italic;
+    font-weight: bold;
+
+} 
+
