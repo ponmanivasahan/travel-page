@@ -1,0 +1,23 @@
+body{
+    background-color: aquamarine;
+    font-size: 20px;
+ }
+img{
+    width: 400px;
+    height: 250px;
+    
+}
+
+a{
+    color: chocolate;
+}
+h3{
+    color: cornflowerblue;
+    font-weight: bold;
+}
+img{
+    float: right;
+}
+img:hover{
+     transform: scale(1.2);
+}

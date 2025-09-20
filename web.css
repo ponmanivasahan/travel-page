@@ -1,0 +1,19 @@
+body{
+    background-color: khaki;
+    background-image: url("web/twitter-facebook-together-exchange-of-information-147413.jpeg");
+    background-size: cover;
+    color:snow;
+
+}
+div{
+    margin-left: 300px;
+    padding: 200px;
+    font-size: 20px;
+}
+
+button:hover{
+    transform: scale(1.2);
+}
+div label {
+    border-radius: 30px;
+}

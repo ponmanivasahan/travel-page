@@ -1,0 +1,24 @@
+h2 {
+    color:#35040e;
+    padding-top: 200px;
+    font-size:75px;
+    margin-left: 40px   ;
+    
+}
+body{
+    background-image:url("travel home/pexels-photo-2662116.jpeg");
+    background-size: cover;
+} 
+body a{
+    text-decoration: none;
+    margin-left: 50px;
+    color:snow;
+    font-size: 30px;
+    border-style: dashed;
+    border-radius: 20px;
+    border-color: black;
+    border-width: 5px;
+    font-style: italic;
+    font-weight: bold;
+
+} 

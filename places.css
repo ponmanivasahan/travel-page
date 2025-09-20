@@ -1,0 +1,28 @@
+body{
+    background-color: wheat;
+
+}
+img:hover{
+    transform: scale(1.1);
+    transition-duration: 3S;
+}
+img {
+    margin-left: 50px;
+    margin-top: 50px;
+    animation-duration: 3s;
+    animation-name: img;
+    border-bottom-right-radius: 100px;
+    border-top-left-radius: 100px;
+}
+@keyframes img {
+    50%{
+        width: 100px;
+        height: 100px;
+    }
+    100%{
+        width:400px;
+        height:400px;
+    }
+}
+
+
